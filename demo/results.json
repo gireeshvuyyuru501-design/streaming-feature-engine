@@ -1,0 +1,113 @@
+{
+  "metrics": [
+    [
+      "Events",
+      "60",
+      "Shuffled arrival times"
+    ],
+    [
+      "Allowed lateness",
+      "5",
+      "Watermark lag"
+    ],
+    [
+      "Late events dropped",
+      "8",
+      "By event-time watermark"
+    ],
+    [
+      "Windows",
+      "6",
+      "Ten time-unit tumbling windows"
+    ]
+  ],
+  "chart": [
+    "Window sum",
+    "All events",
+    "Accepted events"
+  ],
+  "points": [
+    [
+      "0",
+      33,
+      33
+    ],
+    [
+      "1",
+      61,
+      52
+    ],
+    [
+      "2",
+      41,
+      41
+    ],
+    [
+      "3",
+      52,
+      39
+    ],
+    [
+      "4",
+      53,
+      50
+    ],
+    [
+      "5",
+      63,
+      55
+    ]
+  ],
+  "columns": [
+    "Window",
+    "Start",
+    "True sum",
+    "Accepted sum",
+    "Dropped value"
+  ],
+  "rows": [
+    [
+      0,
+      0,
+      33,
+      33,
+      0
+    ],
+    [
+      1,
+      10,
+      61,
+      52,
+      9
+    ],
+    [
+      2,
+      20,
+      41,
+      41,
+      0
+    ],
+    [
+      3,
+      30,
+      52,
+      39,
+      13
+    ],
+    [
+      4,
+      40,
+      53,
+      50,
+      3
+    ],
+    [
+      5,
+      50,
+      63,
+      55,
+      8
+    ]
+  ],
+  "note": "In-memory event-time window/watermark emulator; not Kafka, Flink or durable streaming infrastructure."
+}
